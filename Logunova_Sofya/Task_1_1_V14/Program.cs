@@ -2,6 +2,9 @@ using System;
 
 static class Program
 {
+    /// <summary>
+    /// Считывает x и выводит значения x и y
+    /// </summary>
     static void Main()
     {
         double x = ReadNumber("Введите x: ");
@@ -9,12 +12,22 @@ static class Program
         Console.WriteLine($"x = {x}, y = {y}");
     }
 
+    /// <summary>
+    /// Считывает число с клавиатуры
+    /// </summary>
+    /// <param name="message">Подсказка для ввода</param>
+    /// <returns>Введённое число</returns>
     static double ReadNumber(string message)
     {
         Console.Write(message);
         return Convert.ToDouble(Console.ReadLine());
     }
 
+    /// <summary>
+    /// Вычисляет y по заданной формуле
+    /// </summary>
+    /// <param name="x">Значение аргумента</param>
+    /// <returns>Значение функции y</returns>
     static double CalculateY(double x)
     {
         const double a = 2;
