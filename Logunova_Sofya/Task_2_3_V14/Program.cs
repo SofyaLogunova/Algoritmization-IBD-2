@@ -2,6 +2,9 @@ using System;
 
 static class Program
 {
+    /// <summary>
+    /// Считывает четыре числа и выводит номер отличающегося числа
+    /// </summary>
     static void Main()
     {
         decimal a1 = ReadNumber("a1 = ");
@@ -16,6 +19,11 @@ static class Program
             Console.WriteLine($"n = {n}");
     }
 
+    /// <summary>
+    /// Считывает число с клавиатуры
+    /// </summary>
+    /// <param name="message">Подсказка для ввода</param>
+    /// <returns>Введённое число</returns>
     static decimal ReadNumber(string message)
     {
         const int inputError = 1;
@@ -29,6 +37,14 @@ static class Program
         return number;
     }
 
+    /// <summary>
+    /// Находит число, которое отличается от трёх остальных
+    /// </summary>
+    /// <param name="a1">Первое число</param>
+    /// <param name="a2">Второе число</param>
+    /// <param name="a3">Третье число</param>
+    /// <param name="a4">Четвёртое число</param>
+    /// <returns>Номер отличающегося числа от 1 до 4 или 0, если условие не выполнено</returns>
     static int FindNumber(decimal a1, decimal a2, decimal a3, decimal a4)
     {
         if (a2 == a3 && a3 == a4 && a1 != a2)
