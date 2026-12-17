@@ -1,5 +1,8 @@
 using System;
 
+/// <summary>
+/// Варианты действий с двумя числами
+/// </summary>
 enum Operation
 {
     None,
@@ -7,6 +10,9 @@ enum Operation
     Geometric
 }
 
+/// <summary>
+/// Коды завершения программы
+/// </summary>
 enum ErrorCode
 {
     Success,
